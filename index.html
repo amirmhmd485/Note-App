@@ -34,155 +34,14 @@
             <div class="header">
                 <div class="left">
                     <h3>Your notes</h3>
-                    <p>0 notes</p>
+                    <p class="length">0 notes</p>
                 </div>
                 <div class="right">
-                    <input type="text" placeholder="Search notes...">
+                    <input type="text" placeholder="Search notes..." id="search">
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </div>
             </div>
-            <div class="notes">
-                <div class="note">
-                    <div class="head">
-                        <h3>amir</h3>
-                        <div class="icons">
-                            <i class="fa-solid fa-pen"></i>
-                            <i class="fa-regular fa-trash-can"></i>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <p>
-                            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-                            Fuga aut quibusdam dolorum perspiciatis illo quisquam maiores
-                            iusto tempore alias sed!
-                        </p>
-                    </div>
-                    <div class="foot">
-                        <span>portfolio</span>
-                        <p class="date">2026-7-19</p>
-                    </div>
-                </div>
-                <div class="note">
-                    <div class="head">
-                        <h3>amir</h3>
-                        <div class="icons">
-                            <i class="fa-solid fa-pen"></i>
-                            <i class="fa-regular fa-trash-can"></i>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <p>
-                            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-                            Fuga aut quibusdam dolorum perspiciatis illo quisquam maiores
-                            iusto tempore alias sed!
-                        </p>
-                    </div>
-                    <div class="foot">
-                        <span>portfolio</span>
-                        <p class="date">2026-7-19</p>
-                    </div>
-                </div>
-                <div class="note">
-                    <div class="head">
-                        <h3>amir</h3>
-                        <div class="icons">
-                            <i class="fa-solid fa-pen"></i>
-                            <i class="fa-regular fa-trash-can"></i>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <p>
-                            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-                            Fuga aut quibusdam dolorum perspiciatis illo quisquam maiores
-                            iusto tempore alias sed!
-                        </p>
-                    </div>
-                    <div class="foot">
-                        <span>portfolio</span>
-                        <p class="date">2026-7-19</p>
-                    </div>
-                </div>
-                <div class="note">
-                    <div class="head">
-                        <h3>amir</h3>
-                        <div class="icons">
-                            <i class="fa-solid fa-pen"></i>
-                            <i class="fa-regular fa-trash-can"></i>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <p>
-                            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-                            Fuga aut quibusdam dolorum perspiciatis illo quisquam maiores
-                            iusto tempore alias sed!
-                        </p>
-                    </div>
-                    <div class="foot">
-                        <span>portfolio</span>
-                        <p class="date">2026-7-19</p>
-                    </div>
-                </div>
-                <div class="note">
-                    <div class="head">
-                        <h3>amir</h3>
-                        <div class="icons">
-                            <i class="fa-solid fa-pen"></i>
-                            <i class="fa-regular fa-trash-can"></i>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <p>
-                            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-                            Fuga aut quibusdam dolorum perspiciatis illo quisquam maiores
-                            iusto tempore alias sed!
-                        </p>
-                    </div>
-                    <div class="foot">
-                        <span>portfolio</span>
-                        <p class="date">2026-7-19</p>
-                    </div>
-                </div>
-                <div class="note">
-                    <div class="head">
-                        <h3>amir</h3>
-                        <div class="icons">
-                            <i class="fa-solid fa-pen"></i>
-                            <i class="fa-regular fa-trash-can"></i>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <p>
-                            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-                            Fuga aut quibusdam dolorum perspiciatis illo quisquam maiores
-                            iusto tempore alias sed!
-                        </p>
-                    </div>
-                    <div class="foot">
-                        <span>portfolio</span>
-                        <p class="date">2026-7-19</p>
-                    </div>
-                </div>
-                <div class="note">
-                    <div class="head">
-                        <h3>amir</h3>
-                        <div class="icons" id="icons">
-                            <i class="fa-solid fa-pen"></i>
-                            <i class="fa-regular fa-trash-can"></i>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <p>
-                            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-                            Fuga aut quibusdam dolorum perspiciatis illo quisquam maiores
-                            iusto tempore alias sed!
-                        </p>
-                    </div>
-                    <div class="foot">
-                        <span>portfolio</span>
-                        <p class="date">2026-7-19</p>
-                    </div>
-                </div>
-            </div>
+            <div class="notes"></div>
         </div>
     </div>
 
@@ -215,6 +74,34 @@
         </div>
     </div>
 <!-- end modal -->
+<!-- start edit modal -->
+    <div class="fullscreen2">
+        <div class="modal">
+            <div class="header">
+                <h3>Edit note</h3>
+            </div>
+            <div class="body">
+                <div class="input">
+                    <label for="title">Title</label>
+                    <input type="text" placeholder="note title" id="title2">
+                </div>
+                <div class="input">
+                    <label for="con">Content</label>
+                    <textarea placeholder="write your note here..." id="con2"></textarea>
+                </div>
+                <div class="input">
+                    <label for="tags">tags</label>
+                    <input type="text" placeholder="portfolio,ideas,practice" id="tags2">
+                    <p>separated tags with commas</p>
+                </div>
+            </div>
+            <div class="footer">
+                <button class="cancel2">Cancel</button>
+                <button class="save-change">Save Changes</button>
+            </div>
+        </div>
+    </div>
+<!-- end edit modal -->
 
 
     <script src="note.js"></script>
