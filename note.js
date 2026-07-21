@@ -21,6 +21,8 @@ let contentInput = document.getElementById("con")
 let tagsInput = document.getElementById("tags")
 let notes = document.querySelector(".notes");
 let noteLength = document.querySelector(".length")
+let date = new Date();
+let noteDate = `${date.getFullYear()}-${date.getMonth() + 1}-${date.getDate()}`;
 function addNote(notesArray) {
     notes.innerHTML = "";
     let identify = 0;
@@ -51,13 +53,14 @@ function reset() {
     contentInput.value = "";
     tagsInput.value = "";
 }
+
 function createNote(e) {
     if (titleInput.value != "" && contentInput.value != "" && tagsInput.value != "") {
         let objNote = {
             title: titleInput.value,
             info: contentInput.value,
             tag: tagsInput.value,
-            date: "2026-7-19",
+            date: noteDate,
         }
         noteArray.push(objNote);
         addNote(noteArray);
